@@ -15,7 +15,8 @@
 ### params
 * `const std::string& file_name`
 * `pcl::PointCloud<pcl::PointXYZRGB>::Ptr point_cloud`
-### return `void`
+### return
+* `void`
 Load a point cloud from a PLY file named `file_name`, the point cloud is saved in `point_cloud`.<br>
 `file_name` must be *.ply and file must follow PLY format, otherwise throw an `WRONG_FILE_FORMAT` exception.
 It may throw `FILE_NOT_EXIST/PERMISSION_DENIED/UNEXPECTED_FILE_ERROR/FILE_READ_ERROR/EMPTY_POINT_CLOUD`, too.
