@@ -38,3 +38,12 @@ Save a point cloud to a PLY file named `file_name`, the point cloud is saved in 
 * `void`
 
 Save a point cloud to a PLY file named `file_name`, the point cloud is saved in `point_cloud`, `binary_mode` control the writing format, `true` for binary and `false` for ascii, `false` by default. Set all points color to `unique_color`, 0x00rrggbb, `0x00000000` black by default. `file_name` must be *.ply and file must follow PLY format. 
+
+## `LoadPatch`
+### params
+* [`common::Patch& _patch`](https://github.com/ChenRP07/vvc/wiki/IO#loadpatch)
+* `const std::string& _name`
+### return
+* `void`
+
+Load a patch from a file named `_name`. `_name` must be *.patch, `_patch` should be an empty patch because this method will reset `_patch.cloud` to a new cloud malloced here. 
