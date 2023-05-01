@@ -46,7 +46,7 @@ Save a point cloud to a PLY file named `file_name`, the point cloud is saved in 
 ### return
 * `void`
 
-Load a patch from a file named `_name`. `_name` must be *.patch, `_patch` should be an empty patch because this method will reset `_patch.cloud` to a new cloud malloced here. 
+Load a patch from a binary file named `_name`. `_name` must be *.patch, `_patch` should be an empty patch because this method will reset `_patch.cloud` to a new cloud malloced here. 
 
 ## `SavePatch`
 ### params
@@ -55,4 +55,13 @@ Load a patch from a file named `_name`. `_name` must be *.patch, `_patch` should
 ### return
 * `void`
 
-Save a patch to a file named `_name`. `_name` must be *.patch.
+Save a patch to a binary file named `_name`. `_name` must be *.patch.
+
+## `LoadSlice`
+### params
+* [`common::Slice& _slice`](https://github.com/ChenRP07/vvc/wiki/IO#loadpatch)
+* `const std::string& _name`
+### return
+* `void`
+
+Load a slice from a binary file named `_name`. `_name` must be *.slice, `_slice` should be an empty patch because this method will call `_slice.clear()` and reset `_slice.geometry` `_slice.color` to new vector malloced here. 
