@@ -65,3 +65,11 @@ Save a patch to a binary file named `_name`. `_name` must be *.patch.
 * `void`
 
 Load a slice from a binary file named `_name`. `_name` must be *.slice, `_slice` should be an empty patch because this method will call `_slice.clear()` and reset `_slice.geometry` `_slice.color` to new vector malloced here. 
+## `SaveSlice`
+### params
+* [`const common::Slice& _slice`](https://github.com/ChenRP07/vvc/wiki/IO#loadpatch)
+* `const std::string& _name`
+### return
+* `void`
+
+Save a slice to a binary file named `_name`. `_name` must be *.slice.
