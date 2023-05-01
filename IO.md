@@ -4,7 +4,13 @@
 ## `namespace io`
 
 * [LoadColorPlyFile](https://github.com/ChenRP07/vvc/wiki/IO#void-loadcolorplyfile)
-* LoadColorPlyFile
-* LoadColorPlyFile
+* [SaveColorPlyFile]
+* [SaveUniqueColorPlyFile]
+* [LoadPatch]
+* [SavePatch]
+* [LoadSlice]
+* [SaveSlice]
 
-## `void LoadColorPlyFile()`
+## `void LoadColorPlyFile(const std::string& file_name, pcl::PointCloud<pcl::PointXYZRGB>::Ptr point_cloud)`
+
+## 
