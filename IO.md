@@ -18,7 +18,7 @@
 ### return
 * `void`
 
-Load a point cloud from a PLY file named `file_name`, the point cloud is saved in `point_cloud`.`file_name` must be *.ply and file must follow PLY format.
+Load a point cloud from a PLY file named `file_name`, the point cloud is saved in `point_cloud`. `file_name` must be *.ply and file must follow PLY format.
 ## `SaveColorPlyFile`
 ### params
 * `const std::string& file_name`
@@ -27,4 +27,14 @@ Load a point cloud from a PLY file named `file_name`, the point cloud is saved i
 ### return
 * `void`
 
-Save a point cloud to a PLY file named `file_name`, the point cloud is saved in `point_cloud`, `binary_mode` control the writing format, `true` for binary and `false` for ascii, `false` by default.`file_name` must be *.ply and file must follow PLY format. 
+Save a point cloud to a PLY file named `file_name`, the point cloud is saved in `point_cloud`, `binary_mode` control the writing format, `true` for binary and `false` for ascii, `false` by default. `file_name` must be *.ply and file must follow PLY format. 
+## `SaveUniqueColorPlyFile`
+### params
+* `const std::string& file_name`
+* `pcl::PointCloud<pcl::PointXYZRGB>::Ptr point_cloud`
+* `unsigned int unique_color = 0x000000`
+* `bool binary_mode = false`
+### return
+* `void`
+
+Save a point cloud to a PLY file named `file_name`, the point cloud is saved in `point_cloud`, `binary_mode` control the writing format, `true` for binary and `false` for ascii, `false` by default. Set all points color to `unique_color`, 0x00rrggbb, `0x00000000` black by default. `file_name` must be *.ply and file must follow PLY format. 
