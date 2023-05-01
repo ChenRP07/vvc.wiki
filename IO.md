@@ -47,3 +47,12 @@ Save a point cloud to a PLY file named `file_name`, the point cloud is saved in 
 * `void`
 
 Load a patch from a file named `_name`. `_name` must be *.patch, `_patch` should be an empty patch because this method will reset `_patch.cloud` to a new cloud malloced here. 
+
+## `SavePatch`
+### params
+* [`const common::Patch& _patch`](https://github.com/ChenRP07/vvc/wiki/IO#loadpatch)
+* `const std::string& _name`
+### return
+* `void`
+
+Save a patch to a file named `_name`. `_name` must be *.patch.
